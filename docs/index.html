@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>ProjectNow</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#0B0B0C">
+    <meta name="referrer" content="no-referrer">
+    <!-- Only our own files, and only Google Apps Script to send answers to. No fonts, trackers or scripts from others. -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self' https://script.google.com https://script.googleusercontent.com; base-uri 'none'; form-action 'none'">
+    <link rel="icon" href="icon.svg" type="image/svg+xml">
+    <link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="./">
+        <svg width="30" height="18" viewBox="0 0 120 72" aria-hidden="true"><path d="M24 60a36 36 0 0 1 72 0z"/><path d="M0 60h120v4H0z"/></svg>
+        <span>ProjectNow</span>
+      </a>
+      <div class="languages" role="group" aria-label="Language">
+        <button type="button" value="en" lang="en" aria-label="English">EN</button>
+        <button type="button" value="es" lang="es" aria-label="Español">ES</button>
+      </div>
+    </header>
+    <div class="horizon" aria-hidden="true"><div class="sky"><div class="sun"></div></div></div>
+    <p class="draft" role="note"></p>
+    <main><noscript>This form needs JavaScript. Este formulario necesita JavaScript.</noscript></main>
+  </body>
+</html>
